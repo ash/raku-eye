@@ -1,0 +1,6 @@
+kind	file	was	now	exit	expected_exit	line	expected	got	stderr
+fix	./books/using-raku/sumofdigits.pl	DIFF-OUT	MATCH						
+regression	./challenges/project-euler/003.pl	MATCH	TIMEOUT	142	0	1	6857	(no more output)	
+regression	./snippets/perl6tests/parallel/channel9.pl	MATCH	DIFF-OUT	0	0	1	0² = 0	1² = 1	
+fix	./snippets/perl6tests/regex/30.pl	DIFF-OUT	MATCH						
+fix	./snippets/perl6tests/regex/35.pl	DIFF-OUT	MATCH						

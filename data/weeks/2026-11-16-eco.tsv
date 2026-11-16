@@ -1,0 +1,29 @@
+name	version	released	verdict	detail	seconds	exit	first-error
+LLM::Graph	0.2.0	2026-11-16	dep-fail	LLM::Prompts	44.6	1	FAILED: 02-prompt-parsing.rakutest | # Failed test 'Parsing function cell spec'
+WWW::OpenAI	0.3.22	2026-11-16	pass		1	0	
+LLM::Resources	0.0.4	2026-11-15	dep-fail	LLM::Prompts	6.5	1	FAILED: 02-prompt-parsing.rakutest | # Failed test 'Parsing function cell spec'
+MicroBit	0.0.1	2026-11-15	pass		0.5	0	
+Red	0.2.13	2026-11-15	dep-fail	Configuration	1.7	1	FAILED: 01-config.rakutest | error trying to assign 'bla' into type Int
+Red	0.2.12	2026-11-15	dep-fail	Configuration	1.2	1	FAILED: 01-config.rakutest | error trying to assign 'bla' into type Int
+Red::Driver::DuckDB	0.0.6	2026-11-15	dep-fail	Configuration	1.9	1	FAILED: 01-config.rakutest | error trying to assign 'bla' into type Int
+Red::Driver::DuckDB	0.0.5	2026-11-15	dep-fail	Configuration	1.4	1	FAILED: 01-config.rakutest | error trying to assign 'bla' into type Int
+Red::Driver::DuckDB	0.0.4	2026-11-15	dep-fail	Configuration	1.4	1	FAILED: 01-config.rakutest | error trying to assign 'bla' into type Int
+Red::Driver::DuckDB	0.0.3	2026-11-15	dep-fail	Configuration	1.4	1	FAILED: 01-config.rakutest | error trying to assign 'bla' into type Int
+LibTmux	0.0.1	2026-11-14	pass		0.5	0	
+Rakuast::RakuDoc::Render	1.1.6	2026-11-14	dep-fail	Test::Deeply::Relaxed	2.7	1	FAILED: 05-cache.rakutest | # Failed test 'non-cached - did not preserve the sequence'
+Red	0.2.11	2026-11-14	dep-fail	Configuration	1.1	1	FAILED: 01-config.rakutest | error trying to assign 'bla' into type Int
+Red::Driver::DuckDB	0.0.2	2026-11-14	dep-fail	Configuration	1.4	1	FAILED: 01-config.rakutest | error trying to assign 'bla' into type Int
+Red::Driver::MySQL	0.0.3	2026-11-14	dep-fail	NativeLibs	2	1	FAILED: 02-cannon-name.t | # Failed test 'In CWD'
+Red::Driver::Pg	0.0.2	2026-11-14	dep-fail	NativeLibs	2.1	1	FAILED: 02-cannon-name.t | # Failed test 'In CWD'
+BinaryHeap	2.1.2	2026-11-13	self-fail		42.9	1	FAILED: 01-binaryheap.rakutest | # No such method 'top' for invocant of type 'Iterable'
+RakuPM	1.1.6	2026-11-13	self-fail		1.7	1	FAILED: author-refresh.t | # Failed test 'refresh 退出码 0'
+Rakuish	0.74.0	2026-11-13	dep-fail	Terminal-API	1	1	FAILED: basic.rakutest | get-config failed
+Wheel	0.0.1	2026-11-13	self-fail		0.5	1	FAILED: 02-alias.rakutest | ===SORRY!=== Parse error at line 8: unexpected operator in term position (got '⊥')
+Nimala::Raku-LSP	1.0.1	2026-11-11	dep-fail	NativeLibs	1.7	1	FAILED: 02-cannon-name.t | # Failed test 'In CWD'
+PDF::API6	0.2.12	2026-11-11	dep-fail	Hash::int	2.3	1	FAILED: 01-basic.rakutest | This type cannot unbox to a native integer: P6opaque, Str
+Nimala::Raku-LSP	1.0.0	2026-11-10	dep-fail	NativeLibs	1.2	1	FAILED: 02-cannon-name.t | # Failed test 'In CWD'
+PDF::Class	0.5.33	2026-11-10	dep-build-fail	Base64::Native	1.7	1	
+WWW::Gemini	0.0.26	2026-11-10	pass		0.7	0	
+WWW::OpenAI	0.3.21	2026-11-10	pass		0.8	0	
+JavaScript::D3	0.3.6	2026-11-09	self-fail		2.5	1	FAILED: 06-named-colors.rakutest | # Failed test 'The object is-a 'Map''
+Rakudo	2026.11		unresolved	Rakudo (not in the ecosystem index)	0.4	1	

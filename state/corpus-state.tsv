@@ -1,4 +1,4 @@
-# corpus-commit=f3727e1afa010c2b7f659b4461aac13bd6e83e71 date=2026-11-09
+# corpus-commit=f3727e1afa010c2b7f659b4461aac13bd6e83e71 date=2026-11-16
 MATCH	./books/perl6-at-a-glance/Greet.pm
 MATCH	./books/perl6-at-a-glance/Math.pm
 MATCH	./books/perl6-at-a-glance/N.pm
@@ -454,7 +454,7 @@ MATCH	./books/using-raku/squares3.pl
 DIFF-OUT	./books/using-raku/srand.pl
 MATCH	./books/using-raku/std-deviation.pl
 MATCH	./books/using-raku/stringlength.pl
-DIFF-OUT	./books/using-raku/sumofdigits.pl
+MATCH	./books/using-raku/sumofdigits.pl
 MATCH	./books/using-raku/sumofdigits2.pl
 MATCH	./books/using-raku/sumofelements.pl
 MATCH	./books/using-raku/sumofelements2.pl
@@ -721,7 +721,7 @@ MATCH	./challenges/perl-weekly-challenge/356/ch-1.raku
 MATCH	./challenges/perl-weekly-challenge/362/ch-1.raku
 MATCH	./challenges/project-euler/001.pl
 MATCH	./challenges/project-euler/002.pl
-MATCH	./challenges/project-euler/003.pl
+TIMEOUT	./challenges/project-euler/003.pl
 MATCH	./challenges/project-euler/004.pl
 MATCH	./challenges/project-euler/005.pl
 MATCH	./challenges/project-euler/006.pl
@@ -1639,7 +1639,7 @@ MATCH	./snippets/perl6tests/parallel/channel5.pl
 MATCH	./snippets/perl6tests/parallel/channel6.pl
 MATCH	./snippets/perl6tests/parallel/channel7.pl
 DIFF-OUT	./snippets/perl6tests/parallel/channel8.pl
-MATCH	./snippets/perl6tests/parallel/channel9.pl
+DIFF-OUT	./snippets/perl6tests/parallel/channel9.pl
 DIFF-OUT	./snippets/perl6tests/parallel/junction.pl
 MATCH	./snippets/perl6tests/parallel/lock.pl
 MATCH	./snippets/perl6tests/parallel/new-thread.pl
@@ -1682,12 +1682,12 @@ MATCH	./snippets/perl6tests/regex/27.pl
 MATCH	./snippets/perl6tests/regex/28.pl
 MATCH	./snippets/perl6tests/regex/29.pl
 MATCH	./snippets/perl6tests/regex/3.pl
-DIFF-OUT	./snippets/perl6tests/regex/30.pl
+MATCH	./snippets/perl6tests/regex/30.pl
 MATCH	./snippets/perl6tests/regex/31.pl
 MATCH	./snippets/perl6tests/regex/32.pl
 MATCH	./snippets/perl6tests/regex/33.pl
 MATCH	./snippets/perl6tests/regex/34.pl
-DIFF-OUT	./snippets/perl6tests/regex/35.pl
+MATCH	./snippets/perl6tests/regex/35.pl
 MATCH	./snippets/perl6tests/regex/36.pl
 MATCH	./snippets/perl6tests/regex/37.pl
 MATCH	./snippets/perl6tests/regex/38.pl

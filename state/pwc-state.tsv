@@ -1,4 +1,4 @@
-# run=14 commit=1d07a1406a63002a1d477411b7fc01cc4607596a date=2026-11-09
+# run=15 commit=9944f21b979ddff9fd0d82768b2cbecc5cac8205 date=2026-11-16
 match	challenge-094/jaldhar-h-vyas/raku/ch-1.raku
 skip-rakudo-fails	challenge-094/jaldhar-h-vyas/raku/ch-2.raku
 skip-rakudo-fails	challenge-103/jaldhar-h-vyas/raku/ch-1.raku
@@ -273,7 +273,7 @@ skip-rakudo-fails	challenge-382/arne-sommer/raku/ch-2.raku
 skip-nondeterministic	challenge-382/asherbhs/raku/ch-1.raku
 match	challenge-382/asherbhs/raku/ch-2.raku
 skip-nondeterministic	challenge-382/athanasius/raku/ch-1.raku
-match	challenge-382/athanasius/raku/ch-2.raku
+mismatch	challenge-382/athanasius/raku/ch-2.raku
 skip-rakudo-fails	challenge-382/davidsmith3/raku/ch-1.raku
 skip-rakudo-fails	challenge-382/davidsmith3/raku/ch-2.raku
 skip-rakudo-fails	challenge-382/feng-chang/raku/ch-1.raku
@@ -614,3 +614,19 @@ match	challenge-398/ulrich-rieke/raku/ch-1.raku
 match	challenge-398/ulrich-rieke/raku/ch-2.raku
 match	challenge-398/zapwai/raku/ch-1.raku
 match	challenge-398/zapwai/raku/ch-2.raku
+skip-rakudo-fails	challenge-399/arne-sommer/raku/ch-1.raku
+skip-rakudo-fails	challenge-399/arne-sommer/raku/ch-2.raku
+skip-rakudo-fails	challenge-399/davidsmith3/raku/ch-1.raku
+skip-rakudo-fails	challenge-399/davidsmith3/raku/ch-2.raku
+skip-rakudo-fails	challenge-399/jaldhar-h-vyas/raku/ch-1.raku
+skip-rakudo-fails	challenge-399/jaldhar-h-vyas/raku/ch-2.raku
+skip-rakudo-fails	challenge-399/mark-anderson/raku/ch-1.raku
+skip-rakudo-fails	challenge-399/mark-anderson/raku/ch-2.raku
+match	challenge-399/mohammad-anwar/raku/ch-1.raku
+match	challenge-399/mohammad-anwar/raku/ch-2.raku
+match	challenge-399/packy-anderson/raku/ch-1.raku
+match	challenge-399/packy-anderson/raku/ch-2.raku
+match	challenge-399/roger-bell-west/raku/ch-1.p6
+match	challenge-399/roger-bell-west/raku/ch-2.p6
+match	challenge-399/ulrich-rieke/raku/ch-1.raku
+match	challenge-399/zapwai/raku/ch-1.raku
