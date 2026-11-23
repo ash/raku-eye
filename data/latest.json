@@ -1,1 +1,1 @@
-{"date":"2026-11-16","rakupp_commit":"846087b3e862b2a3cfc26e3ed4ab75f630e3c4a6","pwc":{"tested":93,"match":45,"mismatch":40,"regressions":1,"open_total":40,"pass_total":391},"corpus":{"eligible":1813,"match":1716}}
+{"date":"2026-11-23","rakupp_commit":"c3233c805308e19d937a7b223cc0dc017417007e","pwc":{"tested":100,"match":48,"mismatch":43,"regressions":2,"open_total":43,"pass_total":400},"corpus":{"eligible":1813,"match":1715}}

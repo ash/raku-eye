@@ -1257,6 +1257,7 @@ App::pack.raku:ver<0.1.50>:auth<zef:grizzlysmit>
 App::pack.raku:ver<0.1.51>:auth<zef:grizzlysmit>
 App::pack.raku:ver<0.1.52>:auth<zef:grizzlysmit>
 App::pack.raku:ver<0.1.53>:auth<zef:grizzlysmit>
+App::pack.raku:ver<0.1.54>:auth<zef:grizzlysmit>
 App::pack.raku:ver<0.1.5>:auth<zef:grizzlysmit>
 App::pack.raku:ver<0.1.6>:auth<zef:grizzlysmit>
 App::pack.raku:ver<0.1.7>:auth<zef:grizzlysmit>
@@ -1348,6 +1349,7 @@ Archive::SimpleZip:ver<0.5.0>:auth<cpan:PMQS>
 Archive::SimpleZip:ver<0.6.0>:auth<zef:pmqs>
 Archive::SimpleZip:ver<0.7.0>:auth<zef:pmqs>
 Archive::SimpleZip:ver<0.8.0>:auth<zef:pmqs>
+Archive::SimpleZip:ver<0.8.1>:auth<zef:pmqs>
 Archive::Tar::PP:ver<v0.0.1>:auth<zef:tony-o>
 Arduino::LEDMatrix:ver<0.0.1>:auth<zef:ash>
 Arduino::WiFi:ver<0.0.1>:auth<zef:ash>
@@ -1423,6 +1425,7 @@ ArrayHash:ver<0.3>:auth<cpan:HANENKAMP>
 ArrayHash:ver<0.4.1>:auth<cpan:HANENKAMP>
 ArrayHash:ver<0.4>:auth<cpan:HANENKAMP>
 ArrayHash:ver<1.0.0>:auth<cpan:HANENKAMP>
+Arrow::IPC:ver<0.1.0>:auth<zef:skyter10086>:api<1>
 Ask:ver<0.0.1>:auth<zef:tbrowder>
 Ask:ver<0.0.2>:auth<zef:tbrowder>
 Ask:ver<0.0.3>:auth<zef:tbrowder>
@@ -1683,6 +1686,7 @@ Base58:ver<0.0.2>:auth<github:grondilu>
 Base58:ver<0.0.3>:auth<github:grondilu>
 Base58:ver<0.0.5>:auth<github:grondilu>
 Base64::Native:ver<0.0.10>:auth<zef:dwarring>
+Base64::Native:ver<0.0.11>:auth<zef:dwarring>
 Base64::Native:ver<0.0.4>:auth<cpan:WARRINGD>
 Base64::Native:ver<0.0.5>:auth<cpan:WARRINGD>
 Base64::Native:ver<0.0.6>:auth<cpan:WARRINGD>
@@ -2033,6 +2037,8 @@ CSS::Selector::To::XPath:ver<0.0.6>:auth<cpan:WARRINGD>
 CSS::Selector::To::XPath:ver<0.0.7>:auth<cpan:WARRINGD>
 CSS::Selector::To::XPath:ver<0.0.8>:auth<zef:dwarring>
 CSS::Selector::To::XPath:ver<0.0.9>:auth<zef:dwarring>
+CSS::Specification::Compiler:ver<0.0.1>:auth<zef:dwarring>
+CSS::Specification::Compiler:ver<0.0.2>:auth<zef:dwarring>
 CSS::Specification:ver<0.4.10>:auth<cpan:WARRINGD>
 CSS::Specification:ver<0.4.11>:auth<cpan:WARRINGD>
 CSS::Specification:ver<0.4.12>:auth<zef:dwarring>
@@ -2209,6 +2215,7 @@ Chemistry::Stoichiometry:ver<0.1.5>:auth<zef:antononcube>:api<1>
 Chemistry::Stoichiometry:ver<0.1.6>:auth<zef:antononcube>:api<1>
 Chemistry::Stoichiometry:ver<0.1.8>:auth<zef:antononcube>:api<1>
 Chemistry::Stoichiometry:ver<0.1.9>:auth<zef:antononcube>:api<1>
+Chemistry::Stoichiometry:ver<0.2.0>:auth<zef:antononcube>:api<1>
 Chess:ver<0.1.0>:auth<github:grondilu>
 Chess:ver<0.1.1>:auth<github:grondilu>
 Chess:ver<0.2.0>:auth<github:grondilu>
@@ -2557,8 +2564,10 @@ Compress::Snappy:ver<0.0.2>:auth<github:avuserow>
 Compress::Snappy:ver<0.0.3>:auth<github:avuserow>
 Compress::Zlib::Raw:ver<1.0.0>:auth<github:retupmoca>
 Compress::Zlib::Raw:ver<1.0.1>:auth<github:retupmoca>
+Compress::Zlib::Raw:ver<2.0.0>:auth<zef:apogee>
 Compress::Zlib:ver<1.0.0>:auth<github:retupmoca>
 Compress::Zlib:ver<1.1.0>:auth<github:retupmoca>
+Compress::Zlib:ver<2.0.0>:auth<zef:apogee>
 Compress::Zstd:ver<0.0.1>:auth<cpan:TIMOTIMO>
 Compress::Zstd:ver<0.0.3>:auth<cpan:TIMOTIMO>
 Concurrent::BoundedChannel:ver<0.1.0>:auth<github:gotoexit>
@@ -3182,6 +3191,7 @@ DSL::Examples:ver<0.0.3>:auth<zef:antononcube>
 DSL::Examples:ver<0.0.4>:auth<zef:antononcube>
 DSL::Examples:ver<0.0.5>:auth<zef:antononcube>
 DSL::Examples:ver<0.0.7>:auth<zef:antononcube>
+DSL::Examples:ver<0.0.8>:auth<zef:antononcube>
 DSL::FiniteStateMachines:ver<0.1.0>:auth<zef:antononcube>:api<1>
 DSL::FiniteStateMachines:ver<0.1.1>:auth<zef:antononcube>:api<1>
 DSL::FiniteStateMachines:ver<0.1.2>:auth<zef:antononcube>:api<1>
@@ -3338,6 +3348,7 @@ Data::Reshapers:ver<0.3.5>:auth<zef:antononcube>:api<1>
 Data::Reshapers:ver<0.3.6>:auth<zef:antononcube>:api<1>
 Data::Reshapers:ver<0.3.7>:auth<zef:antononcube>:api<1>
 Data::Reshapers:ver<0.3.8>:auth<zef:antononcube>:api<1>
+Data::Reshapers:ver<0.4.0>:auth<zef:antononcube>:api<1>
 Data::Section::Simple:ver<*>:auth<github:skaji>
 Data::Selector:ver<0.1.0>:auth<github:jdv>
 Data::Selector:ver<1.00>:auth<github:jdv>
@@ -3361,6 +3372,7 @@ Data::TextOrBinary:ver<1.2>:auth<github:jnthn>
 Data::TextOrBinary:ver<1.3>:auth<github:jnthn>
 Data::TextOrBinary:ver<1.4>:auth<zef:raku-community-modules>
 Data::TextOrBinary:ver<1.5>:auth<zef:raku-community-modules>
+Data::TextOrBinary:ver<1.6>:auth<zef:raku-community-modules>
 Data::Transformers:ver<0.0.1>:auth<zef:antononcube>
 Data::Transformers:ver<0.0.2>:auth<zef:antononcube>
 Data::Transformers:ver<0.0.3>:auth<zef:antononcube>
@@ -3918,6 +3930,7 @@ Distribution::Resources::Menu:ver<0.0.2>:auth<zef:sdondley>
 Distribution::Resources::Menu:ver<0.0.3>:auth<zef:sdondley>
 Distribution::Resources::Menu:ver<0.0.4>:auth<zef:sdondley>
 Do123:ver<0.4>:auth<github:nige123>
+Do321:ver<0.7.0>:auth<zef:nige123>:api<1>
 Doc::Executable:ver<0.0.1>:auth<zef:sdondley>
 Doc::Executable:ver<0.0.2>:auth<zef:sdondley>
 Doc::Executable:ver<0.0.3>:auth<zef:sdondley>
@@ -3969,6 +3982,8 @@ Duckie:ver<0.0.11>:auth<zef:bduggan>
 Duckie:ver<0.0.12>:auth<zef:bduggan>
 Duckie:ver<0.0.13>:auth<zef:bduggan>
 Duckie:ver<0.0.14>:auth<zef:bduggan>
+Duckie:ver<0.0.15>:auth<zef:bduggan>
+Duckie:ver<0.0.16>:auth<zef:bduggan>
 Duckie:ver<0.0.1>:auth<cpan:BDUGGAN>
 Duckie:ver<0.0.2>:auth<cpan:BDUGGAN>
 Duckie:ver<0.0.4>:auth<zef:bduggan>
@@ -3977,6 +3992,8 @@ Duckie:ver<0.0.6>:auth<zef:bduggan>
 Duckie:ver<0.0.7>:auth<zef:bduggan>
 Duckie:ver<0.0.8>:auth<zef:bduggan>
 Duckie:ver<0.0.9>:auth<zef:bduggan>
+Duckula:ver<0.18.0>:auth<zef:skyter10086>:api<1>
+Duckula:ver<0.32.0>:auth<zef:skyter10086>:api<1>
 Duo:ver<0.0.1>:auth<github:lucasbuchala>
 EBNF::Grammar:ver<0.1.0>:auth<zef:antononcube>:api<1>
 EBNF::Grammar:ver<0.1.1>:auth<zef:antononcube>:api<1>
@@ -4134,6 +4151,7 @@ Elucid8::Build:ver<0.13.1>:auth<zef:finanalyst>
 Elucid8::Build:ver<0.13.2>:auth<zef:finanalyst>
 Elucid8::Build:ver<0.13.3>:auth<zef:finanalyst>
 Elucid8::Build:ver<0.13.4>:auth<zef:finanalyst>
+Elucid8::Build:ver<0.13.5>:auth<zef:finanalyst>
 Elucid8::Run-locally:ver<0.1.0>:auth<zef:finanalyst>
 Elucid8::Run-locally:ver<0.51.1>:auth<zef:finanalyst>
 Elucid8::Run-locally:ver<0.51.2>:auth<zef:finanalyst>
@@ -4252,6 +4270,7 @@ FEN::Grammar:ver<0.0.5>:auth<zef:vushu>
 FEN::Grammar:ver<0.0.6>:auth<zef:vushu>
 FEN::Grammar:ver<0.0.7>:auth<zef:vushu>
 FFmpegProgressBar:ver<0.0.10>:auth<zef:sasha>
+FFmpegProgressBar:ver<0.0.11>:auth<zef:sasha>
 FFmpegProgressBar:ver<0.0.1>:auth<zef:sasha>
 FFmpegProgressBar:ver<0.0.2>:auth<zef:sasha>
 FFmpegProgressBar:ver<0.0.3>:auth<zef:sasha>
@@ -5265,6 +5284,7 @@ GnomeTools:ver<0.8.2>:auth<zef:martimm>
 GnomeTools:ver<0.8.3>:auth<zef:martimm>
 GnomeTools:ver<0.8.4>:auth<zef:martimm>
 GnomeTools:ver<0.8.5>:auth<zef:martimm>
+GnomeTools:ver<0.8.8>:auth<zef:martimm>
 Godot::Fun:ver<0.0.1>:auth<github:azawawi>
 Godot::Fun:ver<0.1.0>:auth<github:azawawi>
 Godot::Fun:ver<0.2.1>:auth<github:azawawi>
@@ -6442,6 +6462,7 @@ IUP:ver<0.0.2>:auth<github:hankache>
 IUP:ver<v0.5.3>:auth<zef:rir>
 IUP:ver<v0.5.5>:auth<zef:rir>
 IUP:ver<v0.5.6>:auth<zef:rir>
+IZ4:ver<0.44.4>:auth<zef:nige123>:api<1>
 IdClass:ver<0.0.1>:auth<zef:FCO>
 IdClass:ver<0.0.2>:auth<zef:FCO>
 IdClass:ver<0.0.3>:auth<zef:FCO>
@@ -6502,6 +6523,7 @@ Image::PNG::Portable:ver<0.2>:auth<zef:raku-community-modules>
 Image::PNG::Portable:ver<0.3.1>:auth<zef:apogee>
 Image::PNG::Portable:ver<0.3.2>:auth<zef:apogee>
 Image::PNG::Portable:ver<0.3.3>:auth<zef:apogee>
+Image::PNG::Portable:ver<0.3.4>:auth<zef:apogee>
 Image::PNG::Portable:ver<0.3>:auth<zef:apogee>
 Image::QRCode:ver<0.0.3>:auth<zef:FRITH>:api<1>
 Image::QRCode:ver<0.0.5>:auth<cpan:FRITH>:api<1>
@@ -6818,6 +6840,7 @@ JSON::Native:ver<0.0.1>:auth<zef:ash>
 JSON::Native:ver<0.0.2>:auth<zef:ash>
 JSON::Native:ver<0.0.3>:auth<zef:ash>
 JSON::Native:ver<0.1.0>:auth<zef:ash>
+JSON::Native:ver<0.2.0>:auth<zef:ash>
 JSON::OptIn:ver<0.0.1>:auth<cpan:JSTOWE>
 JSON::OptIn:ver<0.0.2>:auth<zef:jonathanstowe>
 JSON::Path:ver<0.1>:auth<cpan:YNOTO>
@@ -7354,6 +7377,7 @@ LLM::Functions:ver<0.5.6>:auth<zef:antononcube>:api<1>
 LLM::Functions:ver<0.5.7>:auth<zef:antononcube>:api<1>
 LLM::Functions:ver<0.5.8>:auth<zef:antononcube>:api<1>
 LLM::Functions:ver<0.5.9>:auth<zef:antononcube>:api<1>
+LLM::Functions:ver<0.6.0>:auth<zef:antononcube>:api<1>
 LLM::Graph:ver<0.0.10>:auth<zef:antononcube>
 LLM::Graph:ver<0.0.11>:auth<zef:antononcube>
 LLM::Graph:ver<0.0.12>:auth<zef:antononcube>
@@ -8687,6 +8711,7 @@ Math::SparseMatrix:ver<0.0.13>:auth<zef:antononcube>
 Math::SparseMatrix:ver<0.0.14>:auth<zef:antononcube>
 Math::SparseMatrix:ver<0.0.15>:auth<zef:antononcube>
 Math::SparseMatrix:ver<0.0.16>:auth<zef:antononcube>
+Math::SparseMatrix:ver<0.0.17>:auth<zef:antononcube>
 Math::SparseMatrix:ver<0.0.1>:auth<zef:antononcube>
 Math::SparseMatrix:ver<0.0.2>:auth<zef:antononcube>
 Math::SparseMatrix:ver<0.0.3>:auth<zef:antononcube>
@@ -8840,6 +8865,7 @@ Mi6::Helper:ver<1.0.2>:auth<zef:tbrowder>:api<2>
 Mi6::Helper:ver<1.1.0>:auth<zef:tbrowder>:api<2>
 Mi6::Helper:ver<1.2.0>:auth<zef:tbrowder>
 Mi6::Helper:ver<1.2.1>:auth<zef:tbrowder>:api<2>
+Mi6::Helper:ver<1.2.2>:auth<zef:tbrowder>:api<2>
 MicroBit:ver<0.0.1>:auth<zef:ash>
 Migration::RTtoGithub:ver<0.0.1>:auth<cpan:ELIZABETH>
 Migration::RTtoGithub:ver<0.0.2>:auth<cpan:ELIZABETH>
@@ -9370,6 +9396,7 @@ Netstring:ver<0.0.3>:auth<zef:raku-community-modules>
 Netstring:ver<0.0.4>:auth<zef:raku-community-modules>
 Nimala::Raku-LSP:ver<1.0.0>:auth<zef:kliklamala>
 Nimala::Raku-LSP:ver<1.0.1>:auth<zef:kliklamala>
+Nimala::Raku-LSP:ver<1.0.2>:auth<zef:kliklamala>
 Node::Ethereum::KZG:ver<0.0.25>:auth<zef:knarkhov>
 Node::Ethereum::KZG:ver<0.0.26>:auth<zef:knarkhov>
 Node::Ethereum::KZG:ver<0.0.28>:auth<zef:knarkhov>
@@ -9377,6 +9404,7 @@ Node::Ethereum::KZG:ver<0.0.29>:auth<zef:knarkhov>
 Node::Ethereum::KZG:ver<0.0.31>:auth<zef:knarkhov>
 Node::Ethereum::KZG:ver<0.0.32>:auth<zef:knarkhov>
 Node::Ethereum::KZG:ver<0.0.33>:auth<zef:knarkhov>
+Node::Ethereum::KZG:ver<0.0.35>:auth<zef:knarkhov>
 Node::Ethereum::Keccak256::Native:ver<0.0.1>:auth<zef:knarkhov>
 Node::Ethereum::Keccak256::Native:ver<0.0.3>:auth<zef:knarkhov>
 Node::Ethereum::Keccak256::Native:ver<0.0.4>:auth<cpan:KNARKHOV>
@@ -9431,6 +9459,7 @@ Notcurses::Native:ver<0.6.5>:auth<zef:apogee>
 Notcurses::Native:ver<0.6.6>:auth<zef:apogee>
 Notcurses::Native:ver<0.7.0>:auth<zef:apogee>
 Notcurses::Native:ver<0.8.0>:auth<zef:apogee>
+Notcurses::Native:ver<0.8.1>:auth<zef:apogee>
 Notify:ver<0.0.5>:auth<zef:ohmycloudy>
 Notify:ver<0.0.6>:auth<zef:ohmycloudy>
 NotoFonts-OT:ver<0.0.1>:auth<zef:tbrowder>
@@ -9588,6 +9617,7 @@ OpenCV:ver<0.0.5>:auth<github:azawawi>
 OpenMPT::Bindings:ver<0.0.1>:auth<zef:sasha>
 OpenMPT::Bindings:ver<0.0.2>:auth<zef:sasha>
 OpenMPT::Bindings:ver<0.0.3>:auth<zef:sasha>
+OpenMPT::Bindings:ver<0.0.4>:auth<zef:sasha>
 OpenRouter::API:ver<0.1.0>:auth<zef:apogee>
 OpenRouter::API:ver<0.1.1>:auth<zef:apogee>
 OpenRouter::API:ver<0.2.0>:auth<zef:apogee>
@@ -9997,6 +10027,7 @@ PDF::Class:ver<0.5.6>:auth<zef:dwarring>
 PDF::Class:ver<0.5.7>:auth<zef:dwarring>
 PDF::Class:ver<0.5.8>:auth<zef:dwarring>
 PDF::Class:ver<0.5.9>:auth<zef:dwarring>
+PDF::Class:ver<0.6.0>:auth<zef:dwarring>
 PDF::Combiner:ver<0.0.1>:auth<zef:tbrowder>
 PDF::Content:ver<0.5.10>:auth<cpan:WARRINGD>
 PDF::Content:ver<0.5.11>:auth<cpan:WARRINGD>
@@ -10189,6 +10220,7 @@ PDF::Tags::Reader:ver<0.0.15>:auth<zef:dwarring>
 PDF::Tags::Reader:ver<0.0.16>:auth<zef:dwarring>
 PDF::Tags::Reader:ver<0.0.17>:auth<zef:dwarring>
 PDF::Tags::Reader:ver<0.0.18>:auth<zef:dwarring>
+PDF::Tags::Reader:ver<0.0.19>:auth<zef:dwarring>
 PDF::Tags::Reader:ver<0.0.1>:auth<cpan:WARRINGD>
 PDF::Tags::Reader:ver<0.0.2>:auth<cpan:WARRINGD>
 PDF::Tags::Reader:ver<0.0.3>:auth<cpan:WARRINGD>
@@ -11288,6 +11320,7 @@ REPL:ver<0.0.23>:auth<zef:lizmat>
 REPL:ver<0.0.24>:auth<zef:lizmat>
 REPL:ver<0.0.25>:auth<zef:lizmat>
 REPL:ver<0.0.26>:auth<zef:lizmat>
+REPL:ver<0.0.27>:auth<zef:lizmat>
 REPL:ver<0.0.2>:auth<zef:lizmat>
 REPL:ver<0.0.3>:auth<zef:lizmat>
 REPL:ver<0.0.4>:auth<zef:lizmat>
@@ -11587,6 +11620,11 @@ RakudoPrereq:ver<1.001003>:auth<github:raku-community-modules>
 RakudoPrereq:ver<1.001004>:auth<github:raku-community-modules>
 RakudoPrereq:ver<1.001005>:auth<github:raku-community-modules>
 RakudoPrereq:ver<1.1>:auth<zef:raku-community-modules>
+Rakuest:ver<0.8.2>:auth<zef:skyter10086>
+Rakuish:ver<0.101.2>:auth<zef:skyter10086>:api<3>
+Rakuish:ver<0.105.0>:auth<zef:skyter10086>:api<3>
+Rakuish:ver<0.106.1>:auth<zef:skyter10086>:api<3>
+Rakuish:ver<0.106.2>:auth<zef:skyter10086>:api<3>
 Rakuish:ver<0.17.4>:auth<zef:skyter10086>:api<1>
 Rakuish:ver<0.17.7>:auth<zef:skyter10086>:api<1>
 Rakuish:ver<0.20.0>:auth<zef:skyter10086>:api<1>
@@ -11696,6 +11734,7 @@ Red::Driver::DuckDB:ver<0.0.6>:auth<zef:FCO>
 Red::Driver::MySQL:ver<0.0.1>:auth<zef:FCO>
 Red::Driver::MySQL:ver<0.0.2>:auth<zef:FCO>
 Red::Driver::MySQL:ver<0.0.3>:auth<zef:FCO>
+Red::Driver::MySQL:ver<0.0.4>:auth<zef:FCO>
 Red::Driver::Pg:ver<0.0.1>:auth<zef:FCO>:api<2>
 Red::Driver::Pg:ver<0.0.2>:auth<zef:FCO>:api<2>
 Red:ver<0.0.1>:auth<cpan:FCO>
@@ -11785,6 +11824,9 @@ Red:ver<0.2.10>:auth<zef:FCO>:api<2>
 Red:ver<0.2.11>:auth<zef:FCO>:api<2>
 Red:ver<0.2.12>:auth<zef:FCO>:api<2>
 Red:ver<0.2.13>:auth<zef:FCO>:api<2>
+Red:ver<0.2.14>:auth<zef:FCO>:api<2>
+Red:ver<0.2.15>:auth<zef:FCO>:api<2>
+Red:ver<0.2.16>:auth<zef:FCO>:api<2>
 Red:ver<0.2.1>:auth<zef:FCO>:api<2>
 Red:ver<0.2.2>:auth<zef:FCO>:api<2>
 Red:ver<0.2.3>:auth<zef:FCO>:api<2>
@@ -12192,6 +12234,7 @@ Shodan:ver<0.0.2>:auth<zef:averna>
 Shodan:ver<0.0.3>:auth<zef:averna>
 Sitemap:ver<0.0.1>:auth<zef:sasha>
 Sitemap:ver<0.0.2>:auth<zef:sasha>
+Sitemap:ver<0.0.3>:auth<zef:sasha>
 SixPM:ver<0.0.11>:auth<zef:FCO>
 SixPM:ver<0.0.1>:auth<github:FCO>
 Slang::AltTernary:ver<0.0.1>:auth<github:mryan>
@@ -14606,6 +14649,8 @@ WWW::LLaMA:ver<0.1.0>:auth<zef:antononcube>:api<1>
 WWW::LLaMA:ver<0.1.1>:auth<zef:antononcube>:api<1>
 WWW::LLaMA:ver<0.1.2>:auth<zef:antononcube>:api<1>
 WWW::LLaMA:ver<0.1.3>:auth<zef:antononcube>:api<1>
+WWW::LLaMA:ver<0.1.4>:auth<zef:antononcube>:api<1>
+WWW::LLaMA:ver<0.1.5>:auth<zef:antononcube>:api<1>
 WWW::MermaidInk:ver<0.1.0>:auth<zef:antononcube>:api<1>
 WWW::MermaidInk:ver<0.1.1>:auth<zef:antononcube>:api<1>
 WWW::MermaidInk:ver<0.1.2>:auth<zef:antononcube>:api<1>
@@ -15374,6 +15419,7 @@ path-utils:ver<0.0.22>:auth<zef:lizmat>
 path-utils:ver<0.0.23>:auth<zef:lizmat>
 path-utils:ver<0.0.24>:auth<zef:lizmat>
 path-utils:ver<0.0.25>:auth<zef:lizmat>
+path-utils:ver<0.0.26>:auth<zef:lizmat>
 path-utils:ver<0.0.2>:auth<zef:lizmat>
 path-utils:ver<0.0.3>:auth<zef:lizmat>
 path-utils:ver<0.0.4>:auth<zef:lizmat>

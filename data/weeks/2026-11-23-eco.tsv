@@ -1,0 +1,47 @@
+name	version	released	verdict	detail	seconds	exit	first-error
+Arrow::IPC	0.1.0	2026-11-23	self-fail		1.5	1	FAILED: 02-write.rakutest | Could not find DB::DuckDB in:
+Duckula	0.32.0	2026-11-23	dep-fail	Arrow::IPC	2.4	1	FAILED: 02-write.rakutest | Could not find DB::DuckDB in:
+GnomeTools	0.8.8	2026-11-23	dep-fail	Cairo	2.8	1	FAILED: matrix.t | # Running cairo version: 1.18.0 (module 0.3.6, Raku 2026.11)
+Math::SparseMatrix	0.0.17	2026-11-22	dep-fail	Math::SparseMatrix::Native	5.7	1	FAILED: 07-values-operations.rakutest | # Failed test 'expected min'
+Nimala::Raku-LSP	1.0.2	2026-11-22	dep-fail	NativeLibs	2.3	1	FAILED: 02-cannon-name.t | # Failed test 'In CWD'
+OpenMPT::Bindings	0.0.4	2026-11-22	self-fail		0.5	1	FAILED: 01-basic.rakutest | An exception X::OpenMPT::Bindings occurred while evaluating a CHECK:
+REPL	0.0.27	2026-11-22	dep-fail	CodeUnit	1.3	1	FAILED: 01-basic.rakutest | # Failed test 'Could we eval'
+Sitemap	0.0.3	2026-11-22	dep-fail	W3C::DOM	37.4	1	FAILED: basic.t | Method 'name' must be implemented by Dtd because it is required by roles: W3C::DOM::DocumentType.
+Data::TextOrBinary	1.6	2026-11-21	pass		0.5	0	
+FFmpegProgressBar	0.0.11	2026-11-21	dep-fail	Pod::To::Man	4.8	1	FAILED: 01-basic.rakutest | # Failed test 'has the class documentation'
+Red	0.2.16	2026-11-21	dep-fail	Configuration	1.5	1	FAILED: 01-config.rakutest | error trying to assign 'bla' into type Int
+WWW::LLaMA	0.1.5	2026-11-21	pass		1.4	0	
+WWW::LLaMA	0.1.4	2026-11-21	pass		0.4	0	
+path-utils	0.0.26	2026-11-21	pass		0.5	0	
+App::pack.raku	0.1.54	2026-11-20	pass		0.9	0	
+Chemistry::Stoichiometry	0.2.0	2026-11-20	dep-fail	Math::Matrix	1	1	FAILED: 010-load.rakutest | # Failed test 'The module can be use-d ok: Math::Matrix'
+Data::Reshapers	0.4.0	2026-11-20	self-fail		2.3	1	FAILED: 01-cross-tabulate-over-arrays.rakutest | # Failed test at /tmp/rakupp-install-81962-Data--Reshapers/dist/t/01-cross-tabulate-over-arrays.rakutest line 32
+Duckula	0.18.0	2026-11-20	dep-fail	Arrow::IPC	1.3	1	FAILED: 02-write.rakutest | Could not find DB::DuckDB in:
+Rakuest	0.8.2	2026-11-20	self-fail		5.4	1	FAILED: 10-stream.rakutest | # Failed test '非流式响应正文照常可读'
+Rakuish	0.106.2	2026-11-20	dep-fail	Terminal-API	1.2	1	FAILED: basic.rakutest | get-config failed
+Red	0.2.15	2026-11-20	dep-fail	Configuration	1.3	1	FAILED: 01-config.rakutest | error trying to assign 'bla' into type Int
+Red	0.2.14	2026-11-20	dep-fail	Configuration	1.3	1	FAILED: 01-config.rakutest | error trying to assign 'bla' into type Int
+Base64::Native	0.0.11	2026-11-19	pass		1.7	0	
+Duckie	0.0.16	2026-11-19	dep-fail	Log::Async	7	1	FAILED: 12-context.rakutest | # Failed test 'Got context'
+LLM::Functions	0.6.0	2026-11-19	pass		38.9	0	
+Rakuish	0.106.1	2026-11-19	dep-fail	Terminal-API	0.6	1	FAILED: basic.rakutest | get-config failed
+Archive::SimpleZip	0.8.1	2026-11-18	dep-fail	CompUnit::Util	1.8	1	FAILED: 01-utils.rakutest | # Failed test 'load again returns same thing'
+CSS::Specification::Compiler	0.0.2	2026-11-18	dep-fail	CSS::Grammar	0.9	1	FAILED: compat.t | # Could not find symbol '&NameComponent' in 'GLOBAL::CSSValue'
+CSS::Specification::Compiler	0.0.1	2026-11-18	dep-fail	CSS::Grammar	0.5	1	FAILED: compat.t | # Could not find symbol '&NameComponent' in 'GLOBAL::CSSValue'
+Do321	0.7.0	2026-11-18	timeout		180	142	
+Elucid8::Build	0.13.5	2026-11-18	dep-fail	Test::Deeply::Relaxed	3.2	1	FAILED: 05-cache.rakutest | # Failed test 'non-cached - did not preserve the sequence'
+IZ4	0.44.4	2026-11-18	pass		136.2	0	
+PDF::Class	0.6.0	2026-11-18	dep-fail	Native::Packing	2.9	1	FAILED: 00-readme.t | # Failed test 'code sample'
+PDF::Tags::Reader	0.0.19	2026-11-18	dep-fail	Native::Packing	2.3	1	FAILED: 00-readme.t | # Failed test 'code sample'
+Rakuish	0.105.0	2026-11-18	dep-fail	Terminal-API	0.9	1	FAILED: basic.rakutest | get-config failed
+Rakuish	0.101.2	2026-11-18	dep-fail	Terminal-API	0.5	1	FAILED: basic.rakutest | get-config failed
+Red::Driver::MySQL	0.0.4	2026-11-18	dep-fail	NativeLibs	2.2	1	FAILED: 02-cannon-name.t | # Failed test 'In CWD'
+Compress::Zlib	2.0.0	2026-11-17	pass		0.4	0	
+Compress::Zlib::Raw	2.0.0	2026-11-17	pass		0.4	0	
+Image::PNG::Portable	0.3.4	2026-11-17	self-fail		1	1	FAILED: 02-read-and-write.rakutest | uncompress data error
+Mi6::Helper	1.2.2	2026-11-17	dep-fail	Pod::To::HTML	3.6	1	FAILED: 011-external.rakutest | Failed to get the directory contents of '/tmp/rakupp-install-95276-Pod--To--HTML/Pod-To-HTML-0.9.3/Pod, indicated by extension.': No such file or directory
+Notcurses::Native	0.8.1	2026-11-17	self-fail		1.3	1	FAILED: 10-channel-exhaustive.rakutest | ===SORRY!=== Parse error at line 1099: Error while compiling module Notcurses::Native::Types (line 1099): Class NcmenuOptions has no attributes, which is illegal with the CStruct representation.
+DSL::Examples	0.0.8	2026-11-16	pass		0.7	0	
+Duckie	0.0.15	2026-11-16	dep-fail	Log::Async	6.8	1	FAILED: 12-context.rakutest | # Failed test 'Got context'
+JSON::Native	0.2.0	2026-11-16	pass		1.3	0	
+Node::Ethereum::KZG	0.0.35	2026-11-16	dep-fail	NativeLibs	3	1	FAILED: 02-cannon-name.t | # Failed test 'In CWD'

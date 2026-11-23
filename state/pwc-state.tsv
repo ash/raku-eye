@@ -1,4 +1,4 @@
-# run=15 commit=9944f21b979ddff9fd0d82768b2cbecc5cac8205 date=2026-11-16
+# run=16 commit=0dd76fcc6eac99504d580412e274d06224d3a457 date=2026-11-23
 match	challenge-094/jaldhar-h-vyas/raku/ch-1.raku
 skip-rakudo-fails	challenge-094/jaldhar-h-vyas/raku/ch-2.raku
 skip-rakudo-fails	challenge-103/jaldhar-h-vyas/raku/ch-1.raku
@@ -15,7 +15,7 @@ mismatch	challenge-371/0rir/raku/ch-1.raku
 match	challenge-371/0rir/raku/ch-2.raku
 skip-rakudo-fails	challenge-371/arne-sommer/raku/ch-1.raku
 skip-rakudo-fails	challenge-371/arne-sommer/raku/ch-2.raku
-match	challenge-371/athanasius/raku/ch-1.raku
+mismatch	challenge-371/athanasius/raku/ch-1.raku
 match	challenge-371/athanasius/raku/ch-2.raku
 skip-rakudo-fails	challenge-371/davidsmith3/raku/ch-1.raku
 skip-rakudo-fails	challenge-371/davidsmith3/raku/ch-2.raku
@@ -58,7 +58,7 @@ match	challenge-372/ulrich-rieke/raku/ch-2.raku
 match	challenge-372/zapwai/raku/ch-1.raku
 match	challenge-372/zapwai/raku/ch-2.raku
 match	challenge-373/0rir/raku/ch-1.raku
-match	challenge-373/0rir/raku/ch-2.raku
+mismatch	challenge-373/0rir/raku/ch-2.raku
 skip-rakudo-fails	challenge-373/arne-sommer/raku/ch-1.raku
 skip-rakudo-fails	challenge-373/arne-sommer/raku/ch-2.raku
 match	challenge-373/athanasius/raku/ch-1.raku
@@ -630,3 +630,23 @@ match	challenge-399/roger-bell-west/raku/ch-1.p6
 match	challenge-399/roger-bell-west/raku/ch-2.p6
 match	challenge-399/ulrich-rieke/raku/ch-1.raku
 match	challenge-399/zapwai/raku/ch-1.raku
+skip-rakudo-fails	challenge-400/arne-sommer/raku/ch-1.raku
+skip-rakudo-fails	challenge-400/arne-sommer/raku/ch-2.raku
+match	challenge-400/athanasius/raku/ch-1.raku
+mismatch	challenge-400/athanasius/raku/ch-2.raku
+skip-rakudo-fails	challenge-400/davidsmith3/raku/ch-1.raku
+skip-rakudo-fails	challenge-400/davidsmith3/raku/ch-2.raku
+skip-rakudo-fails	challenge-400/jaldhar-h-vyas/raku/ch-1.raku
+skip-rakudo-fails	challenge-400/jaldhar-h-vyas/raku/ch-2.raku
+skip-rakudo-fails	challenge-400/mark-anderson/raku/ch-1.raku
+skip-rakudo-fails	challenge-400/mark-anderson/raku/ch-2.raku
+match	challenge-400/mohammad-anwar/raku/ch-1.raku
+match	challenge-400/mohammad-anwar/raku/ch-2.raku
+match	challenge-400/packy-anderson/raku/ch-1.raku
+match	challenge-400/packy-anderson/raku/ch-2.raku
+match	challenge-400/roger-bell-west/raku/ch-1.p6
+match	challenge-400/roger-bell-west/raku/ch-2.p6
+match	challenge-400/ulrich-rieke/raku/ch-1.raku
+match	challenge-400/ulrich-rieke/raku/ch-2.raku
+match	challenge-400/zapwai/raku/ch-1.raku
+match	challenge-400/zapwai/raku/ch-2.raku
