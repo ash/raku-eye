@@ -1,0 +1,6 @@
+kind	file	was	now	exit	expected_exit	line	expected	got	stderr
+fix	./books/perl6-calendar-2019/04-apr-sleep-sort.raku	DIFF-OUT	MATCH						
+fix	./books/raku-one-liners/52a-stars-homework.raku	TIMEOUT	MATCH						
+fix	./books/raku-one-liners/52b-stars-homework-expanded.raku	TIMEOUT	MATCH						
+fix	./snippets/perl6-play/1/bool.pl	DIFF-OUT	MATCH						
+fix	./snippets/perl6tests/parallel/promise7.pl	DIFF-BOTH	MATCH						

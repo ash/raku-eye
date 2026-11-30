@@ -1,4 +1,4 @@
-# corpus-commit=f3727e1afa010c2b7f659b4461aac13bd6e83e71 date=2026-11-23
+# corpus-commit=f3727e1afa010c2b7f659b4461aac13bd6e83e71 date=2026-11-30
 MATCH	./books/perl6-at-a-glance/Greet.pm
 MATCH	./books/perl6-at-a-glance/Math.pm
 MATCH	./books/perl6-at-a-glance/N.pm
@@ -216,7 +216,7 @@ MATCH	./books/perl6-at-a-glance/whatever9.pl
 MATCH	./books/perl6-calendar-2019/01-jan-factorial.raku
 MATCH	./books/perl6-calendar-2019/02-feb-2019th-prime.raku
 MATCH	./books/perl6-calendar-2019/03-mar-circle-area.raku
-DIFF-OUT	./books/perl6-calendar-2019/04-apr-sleep-sort.raku
+MATCH	./books/perl6-calendar-2019/04-apr-sleep-sort.raku
 MATCH	./books/perl6-calendar-2019/05-may-digit-sum.raku
 MATCH	./books/perl6-calendar-2019/07-jul-exact-zero.raku
 MATCH	./books/perl6-calendar-2019/09-sep-increment-array.raku
@@ -294,8 +294,8 @@ MATCH	./books/raku-one-liners/45b-dynamic-scope-blocks.raku
 DIFF-OUT	./books/raku-one-liners/46-compiler-variables.raku
 DIFF-OUT	./books/raku-one-liners/47-call-all-methods.raku
 MATCH	./books/raku-one-liners/50-echo-whatever.raku
-TIMEOUT	./books/raku-one-liners/52a-stars-homework.raku
-TIMEOUT	./books/raku-one-liners/52b-stars-homework-expanded.raku
+MATCH	./books/raku-one-liners/52a-stars-homework.raku
+MATCH	./books/raku-one-liners/52b-stars-homework-expanded.raku
 MATCH	./books/raku-one-liners/53a-eval-simple.raku
 MATCH	./books/raku-one-liners/53c-eval-monkey.raku
 MATCH	./books/raku-one-liners/53d-eval-calculation.raku
@@ -1345,7 +1345,7 @@ MATCH	./snippets/perl6-assorti/27-power.pl
 MATCH	./snippets/perl6-play/1/args.pl
 MATCH	./snippets/perl6-play/1/array.pl
 MATCH	./snippets/perl6-play/1/bare-sigil.pl
-DIFF-OUT	./snippets/perl6-play/1/bool.pl
+MATCH	./snippets/perl6-play/1/bool.pl
 MATCH	./snippets/perl6-play/1/catch-var.pl
 MATCH	./snippets/perl6-play/1/class-assign.pl
 MATCH	./snippets/perl6-play/1/class-build.pl
@@ -1654,7 +1654,7 @@ MATCH	./snippets/perl6tests/parallel/promise3.pl
 MATCH	./snippets/perl6tests/parallel/promise4.pl
 MATCH	./snippets/perl6tests/parallel/promise5.pl
 MATCH	./snippets/perl6tests/parallel/promise6.pl
-DIFF-BOTH	./snippets/perl6tests/parallel/promise7.pl
+MATCH	./snippets/perl6tests/parallel/promise7.pl
 MATCH	./snippets/perl6tests/parallel/promise8.pl
 MATCH	./snippets/perl6tests/parallel/promise9.pl
 DIFF-OUT	./snippets/perl6tests/parallel/thread-id.pl

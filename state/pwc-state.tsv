@@ -1,4 +1,4 @@
-# run=16 commit=0dd76fcc6eac99504d580412e274d06224d3a457 date=2026-11-23
+# run=17 commit=a0c5b7336f19f646f5f6a5dd45ea704d2c1db21b date=2026-11-30
 match	challenge-094/jaldhar-h-vyas/raku/ch-1.raku
 skip-rakudo-fails	challenge-094/jaldhar-h-vyas/raku/ch-2.raku
 skip-rakudo-fails	challenge-103/jaldhar-h-vyas/raku/ch-1.raku
@@ -11,7 +11,7 @@ match	challenge-130/jaldhar-h-vyas/raku/ch-1.raku
 skip-rakudo-fails	challenge-130/jaldhar-h-vyas/raku/ch-2.raku
 match	challenge-131/jaldhar-h-vyas/raku/ch-1.raku
 skip-rakudo-fails	challenge-131/jaldhar-h-vyas/raku/ch-2.raku
-mismatch	challenge-371/0rir/raku/ch-1.raku
+match	challenge-371/0rir/raku/ch-1.raku
 match	challenge-371/0rir/raku/ch-2.raku
 skip-rakudo-fails	challenge-371/arne-sommer/raku/ch-1.raku
 skip-rakudo-fails	challenge-371/arne-sommer/raku/ch-2.raku
@@ -58,7 +58,7 @@ match	challenge-372/ulrich-rieke/raku/ch-2.raku
 match	challenge-372/zapwai/raku/ch-1.raku
 match	challenge-372/zapwai/raku/ch-2.raku
 match	challenge-373/0rir/raku/ch-1.raku
-mismatch	challenge-373/0rir/raku/ch-2.raku
+match	challenge-373/0rir/raku/ch-2.raku
 skip-rakudo-fails	challenge-373/arne-sommer/raku/ch-1.raku
 skip-rakudo-fails	challenge-373/arne-sommer/raku/ch-2.raku
 match	challenge-373/athanasius/raku/ch-1.raku
@@ -82,7 +82,7 @@ mismatch	challenge-374/0rir/raku/ch-1.raku
 match	challenge-374/0rir/raku/ch-2.raku
 skip-rakudo-fails	challenge-374/arne-sommer/raku/ch-1.raku
 skip-rakudo-fails	challenge-374/arne-sommer/raku/ch-2.raku
-match	challenge-374/athanasius/raku/ch-1.raku
+mismatch	challenge-374/athanasius/raku/ch-1.raku
 match	challenge-374/athanasius/raku/ch-2.raku
 skip-rakudo-fails	challenge-374/davidsmith3/raku/ch-1.raku
 skip-rakudo-fails	challenge-374/davidsmith3/raku/ch-2.raku
@@ -650,3 +650,20 @@ match	challenge-400/ulrich-rieke/raku/ch-1.raku
 match	challenge-400/ulrich-rieke/raku/ch-2.raku
 match	challenge-400/zapwai/raku/ch-1.raku
 match	challenge-400/zapwai/raku/ch-2.raku
+skip-rakudo-fails	challenge-401/arne-sommer/raku/ch-1.raku
+skip-rakudo-fails	challenge-401/arne-sommer/raku/ch-2.raku
+mismatch	challenge-401/athanasius/raku/ch-1.raku
+mismatch	challenge-401/athanasius/raku/ch-2.raku
+skip-rakudo-fails	challenge-401/davidsmith3/raku/ch-1.raku
+skip-rakudo-fails	challenge-401/davidsmith3/raku/ch-2.raku
+skip-rakudo-fails	challenge-401/jaldhar-h-vyas/raku/ch-1.raku
+skip-rakudo-fails	challenge-401/jaldhar-h-vyas/raku/ch-2.raku
+skip-rakudo-fails	challenge-401/mark-anderson/raku/ch-1.raku
+skip-rakudo-fails	challenge-401/mark-anderson/raku/ch-2.raku
+match	challenge-401/mohammad-anwar/raku/ch-1.raku
+match	challenge-401/mohammad-anwar/raku/ch-2.raku
+match	challenge-401/packy-anderson/raku/ch-1.raku
+match	challenge-401/packy-anderson/raku/ch-2.raku
+match	challenge-401/roger-bell-west/raku/ch-1.p6
+match	challenge-401/roger-bell-west/raku/ch-2.p6
+match	challenge-401/zapwai/raku/ch-1.raku
