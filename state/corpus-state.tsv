@@ -1,4 +1,4 @@
-# corpus-commit=f3727e1afa010c2b7f659b4461aac13bd6e83e71 date=2026-11-30
+# corpus-commit=f3727e1afa010c2b7f659b4461aac13bd6e83e71 date=2026-12-07
 MATCH	./books/perl6-at-a-glance/Greet.pm
 MATCH	./books/perl6-at-a-glance/Math.pm
 MATCH	./books/perl6-at-a-glance/N.pm
@@ -1179,7 +1179,7 @@ MATCH	./programs/factorial/13-operator-factorial.raku
 MATCH	./programs/factorial/14-methodop-factorial.raku
 MATCH	./programs/factorial/15-cached-factorial.raku
 MATCH	./programs/factorial/16-triangular-factorial.raku
-DIFF-EXIT	./programs/factorial/17-div-factorials.raku
+MATCH	./programs/factorial/17-div-factorials.raku
 MATCH	./programs/factorial/18-diff-factorial.raku
 MATCH	./programs/factorial/19-integral-factorial.raku
 MATCH	./programs/factorial/20-pi-e-factorial.raku
@@ -1345,7 +1345,7 @@ MATCH	./snippets/perl6-assorti/27-power.pl
 MATCH	./snippets/perl6-play/1/args.pl
 MATCH	./snippets/perl6-play/1/array.pl
 MATCH	./snippets/perl6-play/1/bare-sigil.pl
-MATCH	./snippets/perl6-play/1/bool.pl
+DIFF-OUT	./snippets/perl6-play/1/bool.pl
 MATCH	./snippets/perl6-play/1/catch-var.pl
 MATCH	./snippets/perl6-play/1/class-assign.pl
 MATCH	./snippets/perl6-play/1/class-build.pl
@@ -1654,7 +1654,7 @@ MATCH	./snippets/perl6tests/parallel/promise3.pl
 MATCH	./snippets/perl6tests/parallel/promise4.pl
 MATCH	./snippets/perl6tests/parallel/promise5.pl
 MATCH	./snippets/perl6tests/parallel/promise6.pl
-MATCH	./snippets/perl6tests/parallel/promise7.pl
+DIFF-BOTH	./snippets/perl6tests/parallel/promise7.pl
 MATCH	./snippets/perl6tests/parallel/promise8.pl
 MATCH	./snippets/perl6tests/parallel/promise9.pl
 DIFF-OUT	./snippets/perl6tests/parallel/thread-id.pl

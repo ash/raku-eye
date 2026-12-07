@@ -1,0 +1,4 @@
+kind	file	was	now	exit	expected_exit	line	expected	got	stderr
+fix	./programs/factorial/17-div-factorials.raku	DIFF-EXIT	MATCH						
+regression	./snippets/perl6-play/1/bool.pl	MATCH	DIFF-OUT	0	0	4	False	True	
+regression	./snippets/perl6tests/parallel/promise7.pl	MATCH	DIFF-BOTH	0	1	1	(no more output)	Kept	
